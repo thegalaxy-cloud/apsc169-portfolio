@@ -553,3 +553,15 @@ html:has(.image-dialog[open]) { overflow: hidden; }
   .resume-identity { padding-bottom: .5rem; }
   .resume-item { break-inside: avoid; }
 }
+
+/* Original résumé document, displayed as a full-page image. */
+.resume-image-sheet { max-width: 64rem; margin: 0 auto; }
+.resume-image-sheet > a { display: block; border: 1px solid var(--line); box-shadow: 0 6px 24px rgb(27 38 32 / .07); cursor: zoom-in; background: #fff; }
+.resume-image-sheet img { display: block; width: 100%; height: auto; }
+.resume-image-sheet figcaption { text-align: center; }
+@media print {
+  .resume-image-sheet { max-width: none; margin: 0; break-inside: avoid; }
+  .resume-image-sheet > a { border: 0; box-shadow: none; }
+  .resume-image-sheet img { width: auto; max-width: 100%; max-height: 95vh; margin: 0 auto; }
+  .resume-image-sheet figcaption { display: none; }
+}
