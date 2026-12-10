@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How an APSC 169 team developed and tested a passive cooling retrofit with exterior shutters and radiative cooling paint.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Passive Cooling Retrofit | David Li</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html">David Li</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">About Me</a>
+        <a href="project.html" aria-current="page">Project Entry</a>
+        <a href="reflection.html">Reflection</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero project-hero" aria-labelledby="project-title">
+      <div>
+        <p class="kicker">APSC 169 · Team 1 · Fall 2026</p>
+        <h1 id="project-title">Passive cooling for B.C. homes</h1>
+        <p class="lede">Could exterior shutters and reflective paint keep a room cooler during a heat wave without drawing electricity?</p>
+        <p class="hero-text">Our team proposed a retrofit that keeps sunlight off the glass and reflects it from the roof and walls. I helped compare three designs, built the room model, and simulated the combined retrofit. It lowered the modeled peak by 6.9 °C.</p>
+        <a class="text-link" href="#prototype-results">See the test results</a>
+      </div>
+      <figure class="project-hero-image">
+        <a class="figure-link" href="assets/shade-bench.webp" data-figure="Lamp and shutter bench setup">
+          <img src="assets/shade-bench.webp" width="1126" height="1500" alt="A lamp shines at wooden exterior shutter slats on the team’s cardboard room model" fetchpriority="high">
+        </a>
+        <figcaption>The bench prototype puts a lamp in front of a cardboard room so we can compare glass temperatures with and without exterior shade. <span>From Report 4.</span></figcaption>
+      </figure>
+    </section>
+
+    <div class="wrap">
+      <dl class="metrics" aria-label="Cooling targets and model outcome">
+        <div><dt>Modeled peak reduction</dt><dd>6.9 °C</dd></div>
+        <div><dt>Design target</dt><dd>8 °C</dd></div>
+        <div><dt>Budget per room</dt><dd>$1,000 <small>CAD</small></dd></div>
+      </dl>
+      <p class="metrics-note">The simulation came within 1.1 °C of our cooling target. Full-scale performance still needs to be measured.</p>
+    </div>
+
+    <section class="wrap block report-stage" aria-labelledby="report-one">
+      <div class="stage-text">
+        <p class="eyebrow">Report 1</p>
+        <h2 id="report-one">Defining the problem</h2>
+        <p>We began by asking why residential buildings hold on to heat and why mechanical cooling can be difficult for households to access or afford. That research narrowed the design brief to reducing overheating in B.C. homes in a way that residents and property owners could realistically adopt.</p>
+        <div class="contribution">
+          <h3>My contribution</h3>
+          <p>I was the deliverables lead. My responsibilities included presenting the background research that explained why overheating mattered, summarizing team strengths for the work plan, and writing the conclusion that carried the research into the next design stage.</p>
+        </div>
+      </div>
+      <figure class="diagram">
+        <a class="figure-link" href="assets/emissions-context.webp" data-figure="Emissions context from Report 1">
+          <img src="assets/emissions-context.webp" width="1122" height="572" loading="lazy" alt="Government of Canada chart comparing greenhouse gas emissions by economic sector">
+        </a>
+        <figcaption>Report 1 considered emissions and cooling access together. This chart supplied national context for weighing the energy demands of different approaches. From <a href="https://www.canada.ca/en/environment-climate-change/services/environmental-indicators/greenhouse-gas-emissions.html">Environment and Climate Change Canada, as reproduced in Report 1</a>.</figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap block report-stage" aria-labelledby="report-two">
+      <div class="stage-text">
+        <p class="eyebrow">Report 2</p>
+        <h2 id="report-two">Researching existing approaches</h2>
+        <p>Our team turned the need into design requirements and evaluation criteria. We considered who would pay, who would benefit, and what it would take to retrofit an existing room, then mapped the work needed to evaluate and test the concepts.</p>
+        <div class="contribution">
+          <h3>My contribution</h3>
+          <p>I researched and wrote the existing-solutions analysis and was responsible for reference formatting. I compared wall insulation, reflective coatings, radiant barriers, and air barriers by how they change heat transfer. I also looked at where they fall short, including difficulty opening existing walls, moisture in the envelope, and the air gap needed for a radiant barrier.</p>
+        </div>
+      </div>
+      <figure class="diagram">
+        <a class="figure-link" href="assets/work-breakdown.webp" data-figure="Team work breakdown structure">
+          <img src="assets/work-breakdown.webp" width="1299" height="806" loading="lazy" alt="The team’s work breakdown structure, with branches covering research, planning, evaluation, prototypes, risk, and implementation">
+        </a>
+        <figcaption>The work breakdown structure connected research and stakeholder analysis to later tasks such as concept selection, prototyping, and implementation. From Report 2.</figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap block" aria-labelledby="report-three">
+      <div class="report-stage">
+        <div class="stage-text">
+          <p class="eyebrow">Report 3</p>
+          <h2 id="report-three">Sketching and ranking concepts</h2>
+          <p>We passed sketches around the team so each person could build on the original idea. We then scored shortlisted designs against cooling, installation cost, energy use, carbon emissions, and other operating considerations.</p>
+          <div class="contribution">
+            <h3>My contribution</h3>
+            <p>I sketched concepts that combined reflective roofing, insulation, ventilation and solar-powered cooling, and added ideas to teammates’ drawings. I followed up on passive vents and interior radiant barriers. I also worked on the satisfaction curves and tested how shifting five percentage points from cooling effectiveness to production cost changed the ranking.</p>
+          </div>
+        </div>
+        <figure>
+          <div class="sketch-grid">
+            <a class="figure-link" href="assets/sketch-extreme.webp" data-figure="Extremes sketch">
+              <img src="assets/sketch-extreme.webp" width="217" height="154" loading="lazy" alt="The group’s extremes sketch started by David">
+            </a>
+            <a class="figure-link" href="assets/sketch-low-cost.webp" data-figure="Low-cost sketch">
+              <img src="assets/sketch-low-cost.webp" width="243" height="169" loading="lazy" alt="The group’s low-cost sketch started by David">
+            </a>
+            <a class="figure-link" href="assets/sketch-efficiency.webp" data-figure="Energy-efficiency sketch">
+              <img src="assets/sketch-efficiency.webp" width="255" height="186" loading="lazy" alt="The group’s energy-efficiency sketch started by David">
+            </a>
+            <a class="figure-link" href="assets/sketch-cooling.webp" data-figure="Cooling-severity sketch">
+              <img src="assets/sketch-cooling.webp" width="261" height="190" loading="lazy" alt="The group’s cooling-severity sketch started by David">
+            </a>
+          </div>
+          <figcaption>Four drawings I started for the extremes, low-cost, energy-efficiency, and cooling-severity prompts, with additions from teammates. From Report 3.</figcaption>
+        </figure>
+      </div>
+      <div class="decision" id="decision-comparison">
+        <div class="decision-copy">
+          <h3>A five-point shift changed the winner</h3>
+          <p>When I moved five percentage points from cooling to production cost, exterior shades went from third place to first. All three concepts included reflective paint. What changed was how much we valued the additional cooling of solar-powered air conditioning.</p>
+        </div>
+        <table class="rank-table">
+          <caption>Concept rankings under two sets of priorities</caption>
+          <thead><tr><th scope="col">Concept paired with paint</th><th scope="col">Original weights<small>30% cooling<br>20% cost</small></th><th scope="col">Revised weights<small>25% cooling<br>25% cost</small></th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Solar AC and smart thermostat</th><td><strong>First</strong></td><td>Second</td></tr>
+            <tr><th scope="row">Aerogel insulation and solar AC</th><td>Second</td><td>Third</td></tr>
+            <tr><th scope="row">Exterior window shades</th><td>Third</td><td><strong>First</strong></td></tr>
+          </tbody>
+        </table>
+        <p class="source-note">From the original decision matrix and second sensitivity scenario in Report 3. All other weights stayed the same.</p>
+      </div>
+    </section>
+
+    <section class="block prototype-stage" aria-labelledby="report-four">
+      <div class="wrap">
+        <div class="report-stage">
+          <div class="stage-text">
+            <p class="eyebrow">Report 4</p>
+            <h2 id="report-four">Building and testing prototypes</h2>
+            <p>We selected the passive design for its lower expected upfront cost and lack of operating electricity. We used three prototypes to answer different questions about fit, window shading, and room temperature.</p>
+          </div>
+          <div class="stage-text">
+            <div class="contribution">
+              <h3>My contribution</h3>
+              <p>I expanded the report’s technical description of the exterior shades and reflective paint, built the room and shutter assembly in SolidWorks, and ran the thermal simulation in Fusion 360. I held the room geometry and outdoor temperature profile constant and compared the baseline with the combined retrofit to estimate how much it reduced the peak indoor temperature.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="prototype-grid">
+          <figure>
+            <a class="figure-link" href="assets/scaled-drawing.webp" data-figure="Scaled bedroom sketch">
+              <img src="assets/scaled-drawing.webp" width="710" height="597" loading="lazy" alt="Gridded isometric sketch of the scaled bedroom and exterior louvered shutter">
+            </a>
+            <figcaption><strong>Scaled sketch</strong> A 1:10 drawing checked the fit of a 1.4 m shutter assembly over the 1.2 m window. From Report 4.</figcaption>
+          </figure>
+          <figure class="physical">
+            <a class="figure-link" href="assets/shade-prototype.webp" data-figure="Physical model of exterior shutters">
+              <img src="assets/shade-prototype.webp" width="1086" height="1288" loading="lazy" alt="Cardboard model room with wooden slats over a model window, beside a lamp">
+            </a>
+            <figcaption><strong>Physical bench prototype</strong> Seven wooden slats represented adjustable shutters. The lamp gave us a repeatable way to compare glass surface temperatures. From Report 4.</figcaption>
+          </figure>
+          <figure>
+            <a class="figure-link" href="assets/room-cad.webp" data-figure="Virtual room and shutter prototype">
+              <img src="assets/room-cad.webp" width="897" height="721" loading="lazy" alt="Isometric CAD rendering of the prototype room with reflective exterior surfaces and a dark exterior shade over the window">
+            </a>
+            <figcaption><strong>CAD and simulation</strong> The model compared an ordinary finish with reflective roof and wall surfaces and 75% window shade coverage. From Report 4.</figcaption>
+          </figure>
+        </div>
+
+        <section class="results-section" aria-labelledby="prototype-results">
+          <h3 id="prototype-results">What the prototypes tell us</h3>
+          <div class="results-row">
+            <div class="bench-results">
+              <h4>Glass temperature under the lamp</h4>
+              <p>In all five shaded trials, the glass stayed cooler than in any unshaded trial. The difference between the two averages was <strong>6.8 °C</strong>.</p>
+              <table class="bench-table">
+                <caption>Glass surface readings in °C, from Report 4</caption>
+                <thead><tr><th scope="col">Trial</th><th scope="col">Unshaded</th><th scope="col">Shaded</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">1</th><td>31.8</td><td>26.0</td></tr>
+                  <tr><th scope="row">2</th><td>33.5</td><td>25.2</td></tr>
+                  <tr><th scope="row">3</th><td>32.8</td><td>26.2</td></tr>
+                  <tr><th scope="row">4</th><td>32.4</td><td>27.4</td></tr>
+                  <tr><th scope="row">5</th><td>33.1</td><td>24.8</td></tr>
+                </tbody>
+                <tfoot><tr><th scope="row">Mean</th><td>32.7</td><td>25.9</td></tr></tfoot>
+              </table>
+              <p class="source-note">Recalculating from the ten readings gives 6.8 °C. The report lists 6.5 °C with a half-range uncertainty of ±2.15 °C.</p>
+            </div>
+            <div class="room-results">
+              <h4>Peak room-air temperature in the model</h4>
+              <p>With outdoor air varying from 22 to 36 °C, the simulated room peaked at <strong>38.9 °C</strong> with ordinary surfaces and <strong>32.0 °C</strong> with shutters and coating.</p>
+              <figure class="diagram model-plot">
+                <a class="figure-link" href="assets/temperature-plot.webp" data-figure="Simulated indoor temperatures with and without the retrofit">
+                  <img src="assets/temperature-plot.webp" width="1431" height="733" loading="lazy" alt="Time series graph of simulated temperatures showing a 38.9 degree baseline peak and a 32.0 degree peak with exterior shades and coating">
+                </a>
+                <figcaption>The indoor curves separate during the hottest part of the simulated day. The model estimates the combined effect of 75% window shading and the reflective finish. From Report 4.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="wrap block" aria-labelledby="report-five">
+      <div class="report-stage">
+        <div class="stage-text">
+          <p class="eyebrow">Report 5</p>
+          <h2 id="report-five">Planning for implementation</h2>
+          <p>Our proposed rollout mapped approvals, procurement, installation, and landlord maintenance. We used IDEMAT to screen options for the slats, frame, and coating across end-of-life scenarios. The report used substitute data where direct coating data were unavailable, so it could support a preliminary comparison.</p>
+        </div>
+        <div class="stage-text">
+          <div class="contribution">
+            <h3>My contribution</h3>
+            <p>I brainstormed variables for the systems analysis and designed the causal loop diagram. I mapped how each variable affects the next and justified the ones I included or left out. I included coating wear and cleaning because they affect reflectance over time. I treated wind as an external input because it can change how the shutters are used.</p>
+          </div>
+        </div>
+      </div>
+      <figure class="diagram schedule-figure">
+        <a class="figure-link" href="assets/rollout-gantt.webp" data-figure="Proposed implementation Gantt chart">
+          <img src="assets/rollout-gantt.webp" width="1299" height="397" loading="lazy" alt="Proposed implementation Gantt chart showing overlapping and dependent tasks from planning to installation and follow-up">
+        </a>
+        <figcaption><strong>Implementation schedule.</strong> Read from left to right to follow the proposed work from planning through installation, landlord maintenance agreements, and the final report. From Report 5.</figcaption>
+      </figure>
+      <figure class="diagram systems-figure">
+        <a class="figure-link" href="assets/causal-loop.webp" data-figure="Passive cooling systems diagram">
+          <img src="assets/causal-loop.webp" width="2142" height="1386" loading="lazy" alt="Causal loop diagram connecting retrofit approvals, installation, shutter operation, coating reflectance, room temperature, and maintenance">
+        </a>
+        <figcaption><strong>How cooling could affect adoption.</strong> Follow the shading loop from landlord approvals through installations and shaded window area. If monitoring confirms that rooms overheat less, more landlords may approve the retrofit. From the Report 5 systems analysis.</figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap closing" aria-label="Next design question">
+      <p><strong>Next design question</strong> How much does each component change room-air temperature on its own, at full scale, while staying within the installation budget?</p>
+      <a class="button" href="reflection.html">Read my reflection</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <strong>David Li</strong>
+      <span>UBC Okanagan · APSC 169 · 2026</span>
+    </div>
+  </footer>
+</body>
+</html>
