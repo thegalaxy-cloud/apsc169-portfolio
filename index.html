@@ -3,117 +3,158 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="David Li, a first-year UBC Okanagan engineering student. Explore his design work, team projects and interests.">
+  <title>David Li | Mechanical and mechatronics portfolio</title>
+  <meta name="description" content="David Li, first-year engineering student at UBC Okanagan. Robot joint, passive cooling and design team work.">
+  <meta property="og:title" content="David Li | Mechanical and mechatronics portfolio">
+  <meta property="og:description" content="David Li, first-year engineering student at UBC Okanagan. Robot joint, passive cooling and design team work.">
   <meta name="robots" content="noindex, nofollow">
-  <title>David Li | Engineering Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <script src="menu.js" defer></script>
   <script src="gallery.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="wrap header-inner">
+    <div>
       <a class="wordmark" href="index.html">David Li</a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="index.html" aria-current="page">About Me</a>
-        <a href="project.html">Project Entry</a>
-        <a href="reflection.html">Reflection</a>
+      <nav aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <details><summary>Personal projects</summary><div><a href="robot-joint.html">Robot joint<span>15:1 gearbox, in progress</span></a></div></details>
+        <details><summary>Team projects</summary><div><a href="end-cap.html">Underwater vehicle end cap<span>Okanagan Marine Robotics</span></a><a href="project.html">Passive cooling<span>APSC 169 design project</span></a></div></details>
         <a href="resume.html">Résumé</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="profile-masthead" aria-labelledby="about-title">
-      <div class="wrap hero profile-hero">
-        <div>
-          <p class="kicker">Engineering portfolio · UBC Okanagan</p>
-          <h1 id="about-title">David Li</h1>
-          <p class="profile-tagline">Engineering Student | Designer | Problem Solver</p>
-          <p class="hero-text profile-intro">I am an engineering student at the University of British Columbia, Okanagan, who is curious about the world around us and passionate about contributing to the future through my own world.</p>
-          <p class="hero-text">Driven by curiosity and continuous improvement, I enjoy exploring how engineering principles can be applied to solve real-world problems. Through academic projects, engineering design teams, and personal projects, I aim to develop practical experience in CAD modelling, technical analysis, and collaborative team design.</p>
-          <div class="button-row">
-            <a class="button" href="project.html">Read the passive cooling case study</a>
-            <a class="masthead-link" href="#design-teams">Explore my robotics work</a>
-          </div>
-        </div>
-        <figure class="portrait-hero">
-          <img src="assets/david-li-portrait.webp" width="1086" height="1448" alt="Portrait of David Li in a suit and tie" fetchpriority="high">
-        </figure>
-      </div>
-    </section>
-
-    <section class="wrap block intro-grid" aria-labelledby="why-engineering">
-      <div class="section-heading">
-        <h2 id="why-engineering">Why I chose engineering</h2>
-      </div>
+    <section class="hero home" aria-labelledby="name">
       <div>
-        <p>At R.E. Mountain Secondary in Langley, I liked using IB math and physics to explain things I could observe. Engineering gave me a way to act on that curiosity. In APSC 169, a question about how sunlight heats a room became a design decision about what a landlord could afford to put on a window.</p>
-        <p>I want to work in mechanical design and sustainable infrastructure. I’m building skills in SolidWorks, prototyping, and technical communication so I can follow a design from the first drawing through testing and explain why it fits the people who will use it.</p>
-      </div>
-    </section>
-
-    <section class="wrap block" aria-labelledby="design-teams">
-      <div class="section-heading"><h2 id="design-teams">Design team work</h2></div>
-      <div class="team-feature">
-        <figure class="diagram">
-          <a class="figure-link" href="assets/marine-end-cap.webp" data-figure="Underwater enclosure end-cap sketch">
-            <img src="assets/marine-end-cap.webp" width="935" height="885" loading="lazy" alt="SolidWorks sketch of a circular underwater enclosure end cap with three flange features spaced 120 degrees apart">
-          </a>
-          <figcaption>An end-cap sketch I worked on in SolidWorks. The three layout lines are spaced 120° apart to position the flange features around the circular cap.</figcaption>
-        </figure>
-        <div class="team-list">
-          <div>
-            <h3>Okanagan Marine Robotics</h3>
-            <p>On the mechanical team, I’ve been exploring end-cap retention for an underwater enclosure that the team needs to open frequently. I’m learning to consider how the cap is held in place, how the tube seals, and how someone will service it.</p>
-            <a class="text-link" href="https://okmarinerobotics.com/our-journey">Okanagan Marine Robotics team</a>
+        <div class="words">
+          <h1 id="name">David Li</h1>
+          <p class="lead">First-year engineering student at UBC Okanagan, working toward mechanical engineering with a focus on mechatronics.</p>
+          <h2>About me</h2>
+          <p>At R.E. Mountain Secondary in Langley, I used IB mathematics and physics to understand how things around me work. Engineering gave me a way to act on that curiosity.</p>
+          <p>In December 2026, I began my first personal project, a robot joint. It combines CAD, 3D printing, electronics and code, and it’s the first step toward a robotic arm with a force-sensing gripper that I plan to complete.</p>
+          <p>I joined two design teams to learn from upper-year students, and the Engineering Society’s council elected me Chief Returning Officer.</p>
+          <div class="row">
+            <a class="button main" href="robot-joint.html">See the robot joint</a>
+            <a class="button" href="resume.html">Résumé</a>
           </div>
-          <div>
-            <h3>Okanagan Rovercraft</h3>
-            <p>I’ve been researching motor and gearbox options for a servo drive, comparing supplier specifications for torque, weight, and position feedback.</p>
-            <a class="text-link" href="https://okanaganrovercraft.ca/">Okanagan Rovercraft team</a>
-          </div>
+          <p class="mail"><a href="mailto:xli290@student.ubc.ca">xli290@student.ubc.ca</a></p>
+        </div>
+        <div class="stage face">
+          <img src="assets/david-li-portrait.webp" width="1086" height="1448" alt="David Li in a suit and tie">
         </div>
       </div>
     </section>
 
-    <section class="wrap block" aria-labelledby="interests">
-      <div class="section-heading"><h2 id="interests">Beyond engineering</h2></div>
-      <div class="interests-grid">
+    <section class="band" aria-labelledby="projects">
+      <h2 id="projects">Projects</h2>
+      <div class="cards">
+        <article>
+          <a href="robot-joint.html"><img class="whole" src="assets/gearbox.svg" width="1020" height="1020" loading="lazy" alt="Drawing of the gearbox: a yellow lobed disc inside a ring of rollers"></a>
+          <p class="kind">Personal project, December 2026 to now</p>
+          <h3><a href="robot-joint.html">3D-printed gearbox for a robot joint</a></h3>
+          <p>Modelled and printed five parts of a 15:1 cycloidal gearbox, and corrected the fits through test prints. The motor, screws and rollers now fit the housing.</p>
+          <ul class="tags" aria-label="Skills"><li>SolidWorks</li><li>3D printing</li><li>Fit testing</li></ul>
+        </article>
+        <article>
+          <a href="end-cap.html"><img class="whole" src="assets/marine-end-cap.webp" width="935" height="885" loading="lazy" alt="SolidWorks sketch of a round end cap with three flanges"></a>
+          <p class="kind">Okanagan Marine Robotics, October 2026 to now</p>
+          <h3><a href="end-cap.html">End cap for an underwater vehicle</a></h3>
+          <p>Designed and modelled the three flanges that carry the cap’s rods, and added hinges to the design. The team has 3D printed a prototype.</p>
+          <ul class="tags" aria-label="Skills"><li>SolidWorks</li><li>Mechanical design</li><li>Teamwork</li></ul>
+        </article>
+        <article>
+          <a href="project.html"><img src="assets/shade-prototype.webp" width="1086" height="1288" loading="lazy" alt="Cardboard model room with wooden slats over its window, beside a lamp"></a>
+          <p class="kind">APSC 169 team project, fall 2026</p>
+          <h3><a href="project.html">Passive cooling for B.C. homes</a></h3>
+          <p>Modelled a room with exterior shutters and simulated a heat wave. The peak temperature fell by 6.9&nbsp;°C, against a target of 8&nbsp;°C.</p>
+          <ul class="tags" aria-label="Skills"><li>SolidWorks</li><li>Thermal simulation</li><li>Bench testing</li></ul>
+        </article>
+      </div>
+      <div class="also">
+        <div>
+          <p class="kind">Okanagan Rovercraft, fall 2026 to now</p>
+          <h3>Servo drive wheels for a rover</h3>
+        </div>
+        <div>
+          <p>I’m part of a two-year Okanagan Rovercraft project to design servo drive wheels that replace the rover’s current direct-drive wheels and give it more degrees of freedom. I proposed structural concepts, and I’m now selecting the motors by comparing torque and weight.</p>
+          <ul class="tags" aria-label="Skills"><li>Motor selection</li><li>Concept design</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band field" aria-labelledby="skills">
+      <div class="split">
+        <h2 id="skills">Skills, and where I’ve used them</h2>
+        <div class="table">
+          <table class="stack">
+            <thead><tr><th scope="col">Skill</th><th scope="col">Where I used it</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">SolidWorks</th><td>Modelled five robot joint parts, the flanges for the marine robotics end cap, and the room and shutter assembly for the cooling project</td></tr>
+              <tr><th scope="row">3D printing and fitting</th><td>Printed test rings and trial shafts to find the sizes that fit real bearings and a motor shaft</td></tr>
+              <tr><th scope="row">Thermal simulation</th><td>Compared a room with and without the cooling retrofit in Fusion 360</td></tr>
+              <tr><th scope="row">Testing and analysis</th><td>Checked how sensitive our design choice was to its scoring weights, and compared five shaded and five unshaded bench trials</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="life">
+      <h2 id="life" style="margin-bottom:32px">Leadership and activities</h2>
+      <div class="life">
+        <div>
+          <article>
+            <h3>Chief Returning Officer</h3>
+            <p>The Engineering Society’s council elected me to run its fall election. I led the All Candidates Meeting, checked nominations, approved campaign posters and answered questions about the voting rules.</p>
+          </article>
+          <article>
+            <h3>Animal Support Club</h3>
+            <p>I co-founded this club at my high school, contacted shelters, coordinated volunteer shifts and fundraisers, and cared for cats at a local shelter.</p>
+          </article>
+          <article>
+            <h3>Choir</h3>
+            <p>I sang in my high school’s concert and chamber choirs, including at a UBC invitational performance, and passed on what older singers taught me to newer ones.</p>
+          </article>
+        </div>
+        <article class="face">
+          <figure>
+          <a class="figure-link" href="assets/cross-country-provincials-2024.webp" data-figure="Cross-country provincials, 2024">
+            <img src="assets/cross-country-provincials-2024.webp" width="1537" height="2048" loading="lazy" alt="David in a race bib in front of a BC School Sports tent">
+          </a>
+        </figure>
+          <h3>Cross-country</h3>
+          <p>I found my passion for running at a school Terry Fox event, joined my high school’s team in Grade 11 and qualified for the 2024 provincials.</p>
+        </article>
         <article>
           <figure>
-            <a class="figure-link" href="assets/badminton-provincials.webp" data-figure="Badminton provincial championship plaque">
-              <img src="assets/badminton-provincials.webp" width="929" height="1090" loading="lazy" alt="School team photo and 13th-place plaque from the 2025–26 BC School Sports boys badminton provincial championship">
-            </a>
-            <figcaption>Our school team placed 13th at the 2025–26 BC School Sports boys badminton provincials.</figcaption>
-          </figure>
+          <a class="figure-link" href="assets/badminton-provincials.webp" data-figure="Badminton provincials plaque">
+            <img src="assets/badminton-provincials.webp" width="929" height="1090" loading="lazy" alt="Team photo and 13th-place plaque from the 2025–26 BC School Sports boys badminton championship">
+          </a>
+        </figure>
           <h3>Badminton</h3>
-          <p>After I missed the junior team, I organized regular sessions with other players at our community centre. We talked through doubles rotation and shot choices between matches. I eventually earned a spot on the senior team and represented my school at provincials.</p>
-        </article>
-        <article>
-          <figure class="race">
-            <a class="figure-link" href="assets/cross-country-provincials-2024.webp" data-figure="2024 cross-country provincials">
-              <img src="assets/cross-country-provincials-2024.webp" width="1537" height="2048" loading="lazy" alt="David in his R.E. Mountain singlet and race bib, holding up a peace sign in front of a blue BC School Sports tent">
-            </a>
-            <figcaption>I represented R.E. Mountain at the B.C. cross-country provincials at Jericho Beach Park in Vancouver on November 2, 2024.</figcaption>
-          </figure>
-          <h3>Cross-country</h3>
-          <p>A school event about Terry Fox inspired me to start running regularly. I joined the cross-country team in Grade 11 and qualified for provincials. I still enjoy the steady work of building endurance.</p>
-        </article>
-        <article class="interest-text">
-          <h3>Choir</h3>
-          <p>I sang in concert and chamber choir, including at a UBC invitational performance. Older singers helped me improve my technique, and I enjoyed passing what I learned on to newer singers.</p>
-          <h3>Animal welfare</h3>
-          <p>I co-founded my school’s Animal Support Club. I contacted shelters, coordinated volunteer shifts and fundraisers, and helped feed cats and clean their quarters at a local shelter.</p>
+          <p>I missed the junior team, organized my own practice sessions, and later made the senior team. We placed 13th at the <span class="nb">2025–26</span> provincials.</p>
         </article>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <strong>David Li</strong>
-      <span>UBC Okanagan · APSC 169 · 2026</span>
+    <div>
+      <div>
+        <h2>Get in touch</h2>
+        <p>David Li, engineering student, UBC Okanagan<br><a href="mailto:xli290@student.ubc.ca">xli290@student.ubc.ca</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="robot-joint.html">Robot joint</a>
+        <a href="end-cap.html">Underwater vehicle end cap</a>
+        <a href="project.html">Passive cooling</a>
+        <a href="resume.html">Résumé</a>
+      </nav>
     </div>
   </footer>
 </body>

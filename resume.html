@@ -3,38 +3,129 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="David Li's engineering résumé, education, design team experience and leadership.">
-  <meta name="robots" content="noindex, nofollow">
   <title>Résumé | David Li</title>
+  <meta name="description" content="David Li’s résumé: education, design teams, projects and leadership.">
+  <meta property="og:title" content="Résumé | David Li">
+  <meta property="og:description" content="David Li’s résumé: education, design teams, projects and leadership.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <script src="menu.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="wrap header-inner">
+    <div>
       <a class="wordmark" href="index.html">David Li</a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="index.html">About Me</a>
-        <a href="project.html">Project Entry</a>
-        <a href="reflection.html">Reflection</a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <details><summary>Personal projects</summary><div><a href="robot-joint.html">Robot joint<span>15:1 gearbox, in progress</span></a></div></details>
+        <details><summary>Team projects</summary><div><a href="end-cap.html">Underwater vehicle end cap<span>Okanagan Marine Robotics</span></a><a href="project.html">Passive cooling<span>APSC 169 design project</span></a></div></details>
         <a href="resume.html" aria-current="page">Résumé</a>
       </nav>
     </div>
   </header>
-  <main id="main" class="wrap resume-main">
-    <div class="resume-heading">
-      <div><p class="kicker">Professional profile</p><h1>Résumé</h1><p>Education, engineering experience, leadership and community involvement.</p></div>
-      <button class="button resume-print" type="button" onclick="window.print()">Print / Save as PDF</button>
-    </div>
-    <figure class="resume-image-sheet">
-      <a href="assets/david-li-resume.webp" target="_blank" rel="noopener" aria-label="Open full-resolution résumé image">
-        <img src="assets/david-li-resume.webp" alt="David Li's original one-page résumé, including qualifications, engineering design team experience, volunteering, school involvement and education." width="1530" height="1980" fetchpriority="high">
-      </a>
-      <figcaption>Click the résumé to view the full-resolution image.</figcaption>
-    </figure>
+
+  <main id="main">
+    <section class="band field cv" aria-labelledby="title">
+      <div>
+        <div class="bar">
+          <h1 id="title">Résumé</h1>
+          <div class="row">
+            <a class="button main" href="assets/david-li-resume.pdf" target="_blank" rel="noopener">Open PDF</a>
+            <a class="button" href="assets/david-li-resume.pdf" download="David Li Resume.pdf">Download</a>
+          </div>
+        </div>
+        <a class="sheet" href="assets/david-li-resume.pdf" target="_blank" rel="noopener" aria-label="Open the résumé as a PDF"><img src="assets/david-li-resume.svg" width="612" height="792" alt=""></a>
+        <div class="hidden-text">
+        <h2>Résumé text</h2>
+        <p>xli290@student.ubc.ca, (604) 308-5709, Langley, BC</p>
+        <section>
+          <h3>Education</h3>
+          <div>
+            <div><h4>Bachelor of Applied Science</h4><span>Expected April 2031</span><p>University of British Columbia, Okanagan</p></div>
+            <ul>
+              <li>First-term average: 81.2% (5 of 6 courses graded)</li>
+            </ul>
+            <div><h4>International Baccalaureate Diploma</h4><span>May 2026</span><p>R.E. Mountain Secondary School</p></div>
+            <ul>
+              <li>35/45 points, with Higher Level Physics and Higher Level Mathematics: Analysis and Approaches</li>
+              <li>Awards: BC Achievement Scholarship ($1,250) and District/Authority Scholarship ($1,250), 2026</li>
+            </ul>
+          </div>
+        </section>
+        <section>
+          <h3>Engineering Design Teams</h3>
+          <div>
+            <div><h4>Mechanical Team Member, Hull Team</h4><span>Oct 2026 – Present</span><p>Okanagan Marine Robotics</p></div>
+            <ul>
+              <li>Work with two teammates on redesigned end caps for a competition underwater vehicle, using an added aluminum cap and three threaded rods to hold them in place at depth</li>
+              <li>Designed and modelled the cap’s three mounting flanges in SolidWorks, spaced 120° apart to carry the rods</li>
+              <li>Added hinges to the end cap design; the team has since 3D printed a prototype</li>
+            </ul>
+            <div><h4>Team Member, Servo Drive Wheels</h4><span>Fall 2026 – Present</span><p>Okanagan Rovercraft</p></div>
+            <ul>
+              <li>Help design servo drive wheels to replace the team’s current design, contributing structural concepts</li>
+              <li>Select motors and gearboxes by comparing supplier specifications for torque, weight and position feedback</li>
+            </ul>
+          </div>
+        </section>
+        <section>
+          <h3>Engineering Projects</h3>
+          <div>
+            <div><h4>Robotic Arm Joint</h4><span>In progress</span><p>Personal project</p></div>
+            <ul>
+              <li>Modelled the cycloidal disc, housing, off-centre shaft and rollers of a 15:1 gearbox in SolidWorks from drawings, for a joint driven by a stepper motor</li>
+              <li>3D printed all five parts and revised the model after test fits; the motor, screws and rollers now fit the housing</li>
+            </ul>
+            <div><h4>Passive Cooling Retrofit for BC Homes</h4><span>Sep – Dec 2026</span><p>Five-person design project</p></div>
+            <ul>
+              <li>Modelled a room with exterior shutters in SolidWorks and ran a thermal simulation in Fusion 360, estimating a 6.9 °C lower peak temperature against an 8 °C target</li>
+              <li>Compared existing cooling solutions and tested how cost weighting changed the team’s design ranking, moving exterior shades from third place to first</li>
+            </ul>
+          </div>
+        </section>
+        <section>
+          <h3>Leadership and Volunteering</h3>
+          <div>
+            <div><h4>Chief Returning Officer</h4><span>Sep 2026 – Present</span><p>Okanagan Engineering Society</p></div>
+            <ul>
+              <li>Elected by the society’s council to run its fall election, from the All Candidates Meeting to reporting results</li>
+              <li>Checked nominations, approved campaign posters, explained election rules and answered voting questions</li>
+            </ul>
+            <div><h4>Co-Founder and Vice President</h4><span>2023 – 2026</span><p>Animal Support Club</p></div>
+            <ul>
+              <li>Led 30+ members a year in school-wide events that raised over $2,000 for local animal shelters</li>
+              <li>Set up volunteer placements for members at the LAPS animal shelter, and cared for cats there from 2024</li>
+            </ul>
+          </div>
+        </section>
+        <section>
+          <h3>Skills and Interests</h3>
+          <div>
+            <p><b>Technical:</b> SolidWorks (intermediate), Fusion 360 thermal simulation, 3D printing, Arduino, Python</p>
+            <p><b>Interests:</b> Badminton (BC School Sports Provincials, 2025 and 2026), cross-country running, choral singing</p>
+          </div>
+        </section>
+        </div>
+      </div>
+    </section>
   </main>
+
   <footer class="site-footer">
-    <div class="wrap footer-inner"><strong>David Li</strong><span>UBC Okanagan · APSC 169 · 2026</span></div>
+    <div>
+      <div>
+        <h2>Get in touch</h2>
+        <p>David Li, engineering student, UBC Okanagan<br><a href="mailto:xli290@student.ubc.ca">xli290@student.ubc.ca</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="robot-joint.html">Robot joint</a>
+        <a href="end-cap.html">Underwater vehicle end cap</a>
+        <a href="project.html">Passive cooling</a>
+        <a href="resume.html" aria-current="page">Résumé</a>
+      </nav>
+    </div>
   </footer>
 </body>
 </html>

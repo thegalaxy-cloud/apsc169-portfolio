@@ -9,8 +9,8 @@ if (figures.length && typeof HTMLDialogElement !== 'undefined') {
     <div class="dialog-header">
       <p id="image-dialog-title">Image detail</p>
       <div class="dialog-actions">
-        <form method="dialog"><button autofocus>Close</button></form>
-        <button type="button" class="zoom-toggle" aria-controls="image-view">Zoom in</button>
+        <form method="dialog"><button class="button" autofocus>Close</button></form>
+        <button type="button" class="button zoom-toggle" aria-controls="image-view">Zoom in</button>
         <a target="_blank" rel="noopener">Open original</a>
       </div>
     </div>
@@ -37,11 +37,6 @@ if (figures.length && typeof HTMLDialogElement !== 'undefined') {
 
   for (const figure of figures) {
     figure.setAttribute('aria-haspopup', 'dialog');
-    const hint = document.createElement('span');
-    hint.className = 'figure-hint';
-    hint.setAttribute('aria-hidden', 'true');
-    hint.textContent = 'Enlarge';
-    figure.append(hint);
     figure.addEventListener('click', (event) => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
