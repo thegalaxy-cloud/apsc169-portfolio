@@ -42,17 +42,16 @@
           <p class="kind">Personal project, in progress since December 2026</p>
           <h1 id="title">A 3D-printed gearbox for a robot joint</h1>
           <p class="lead">A small motor spins fast but weakly. A robot arm needs the opposite, so I’m building a 15:1 cycloidal gearbox that trades speed for torque.</p>
-          <p>Throughout December, I modelled the disc, rollers and housing in SolidWorks, 3D printed them, and tested the cycloidal motion by hand. I’ve also modelled the housing cover and output carrier, and printing them comes next.</p>
+          <p>Throughout December, I modelled eight parts in SolidWorks, 3D printed them, and tested the cycloidal motion by hand. Next, I’ll check how the newest prints fit and assemble the joint.</p>
           <div class="row"><a class="button" href="#status">See where it stands</a></div>
         </div>
         <div class="stage">
           <div class="joint3d">
-            <div class="view"><img src="assets/joint-exploded.webp" width="1000" height="1200" alt="Exploded view of the robot joint. From the bottom: motor, housing, off-centre shaft, rollers, yellow cycloidal disc, output rollers, output carrier, cover and output plate. The carrier, cover and output plate are see-through because they aren’t printed yet."></div>
+            <div class="view"><img src="assets/joint-exploded.webp" width="1000" height="1200" alt="Exploded view of the robot joint. From the bottom: motor, housing, off-centre shaft, rollers, yellow cycloidal disc, output rollers, output carrier, cover and output plate."></div>
             <div class="panel" hidden>
               <button type="button" class="button">Pause</button>
               <label>Pull apart<input type="range" min="0" max="100" value="100"></label>
             </div>
-            <ul class="key"><li>Printed or purchased</li><li class="todo">Still to print</li></ul>
             <p class="note">3D model of the full joint.<span hidden> Drag to turn it.</span></p>
           </div>
         </div>
@@ -92,9 +91,9 @@
       <div class="split">
         <h2 id="mine">What I did</h2>
         <ul class="points">
-          <li>Modelled the disc, housing, off-centre shaft, both rollers, housing cover and output carrier in SolidWorks.</li>
+          <li>Modelled the disc, housing, off-centre shaft, both rollers, housing cover, output carrier and output plate in SolidWorks.</li>
           <li>Measured the motor shaft, and printed test rings to find the hole size each bearing needs.</li>
-          <li>Printed all but the cover and carrier, and changed the dimensions when a first version didn’t fit.</li>
+          <li>Printed all eight, and changed the dimensions when a first version didn’t fit.</li>
           <li>Tested the disc by rolling it around the ring, and checked the motor, screws and rollers in the housing.</li>
         </ul>
       </div>
@@ -159,8 +158,12 @@
     <section class="band field" id="status" aria-labelledby="status-title">
       <div class="intro">
         <h2 id="status-title">Where each part stands</h2>
-        <p class="note">Updated December 30, 2026</p>
+        <p class="note">Updated December 31, 2026</p>
       </div>
+      <figure style="margin-bottom:28px">
+        <img src="assets/joint-parts.webp" width="1600" height="1042" loading="lazy" alt="The real parts laid out on a wooden table and labelled: housing, cover, output carrier, output plate, cycloidal disc, rollers, off-centre shaft, two bearings, stepper motor, screws and nuts">
+        <figcaption>The real parts, printed and purchased, before assembly.</figcaption>
+      </figure>
       <div class="table">
         <table class="stack">
           <thead><tr><th scope="col">Part</th><th scope="col">State</th><th scope="col">What I know so far</th></tr></thead>
@@ -169,9 +172,9 @@
             <tr><th scope="row">Off-centre shaft</th><td><span class="state done">Fits</span></td><td>One of three trial sizes fits the motor shaft, bearing and set screw. Later reprints came out too tight, so I’m keeping that one</td></tr>
             <tr><th scope="row">Rollers</th><td><span class="state done">Fits</span></td><td>All printed. The ring rollers spin freely on M4 screws</td></tr>
             <tr><th scope="row">Housing</th><td><span class="state done">Fits</span></td><td>Printed. The motor, screws and rollers all fit</td></tr>
-            <tr><th scope="row">Housing cover</th><td><span class="state">Modelled</span></td><td>Finished in SolidWorks. Next, I’ll print it and check the large bearing in it</td></tr>
-            <tr><th scope="row">Output carrier</th><td><span class="state">Modelled</span></td><td>Finished in SolidWorks. Next, I’ll print it and check its hub in the large bearing</td></tr>
-            <tr><th scope="row">Output plate</th><td><span class="state">Next</span></td><td>To be modelled and printed</td></tr>
+            <tr><th scope="row">Housing cover</th><td><span class="state">Printed</span></td><td>Next, I’ll check the large bearing in it</td></tr>
+            <tr><th scope="row">Output carrier</th><td><span class="state">Printed</span></td><td>Next, I’ll check its hub in the large bearing</td></tr>
+            <tr><th scope="row">Output plate</th><td><span class="state">Printed</span></td><td>Next, I’ll check its fit with the output carrier</td></tr>
             <tr><th scope="row">Motor, driver and code</th><td><span class="state">Next</span></td><td>NEMA 17 stepper, TMC2209 driver and Arduino, to be run without the gearbox first</td></tr>
           </tbody>
         </table>

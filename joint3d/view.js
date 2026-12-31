@@ -27,8 +27,8 @@
     [324, 'output', 'Output plate', ['output', 'blue']],
     [355, 'output', '', ['m3_out', 'steel']]
   ];
-  // Not printed yet. Drawn see-through.
-  const TODO = new Set(['carrier', 'cover', 'output']);
+  // Parts that aren't printed yet go here and are drawn see-through. All are printed now.
+  const TODO = new Set();
   const load = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.append(s); });
 
   const start = () => {
