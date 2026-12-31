@@ -12,5 +12,6 @@ Plain HTML, CSS and JavaScript, served by GitHub Pages. There is no build step.
 - `joint3d/` and `gripper3d/`: spinning exploded views, using three.js (MIT licence)
 - `menu.js`: closes the project dropdowns
 - `gallery.js`: opens pictures larger
+- Visits are counted without cookies by GoatCounter; the script tag is in each page's head
 
 The version submitted for APSC 169 is commit `000859c`.
