@@ -27,7 +27,7 @@
     [324, 'output', 'Output plate', ['output', 'blue']],
     [355, 'output', '', ['m3_out', 'steel']]
   ];
-  // Not modelled or printed yet. Drawn see-through.
+  // Not printed yet. Drawn see-through.
   const TODO = new Set(['carrier', 'cover', 'output']);
   const load = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.append(s); });
 

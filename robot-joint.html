@@ -40,12 +40,12 @@
         </div>
         <div class="stage">
           <div class="joint3d">
-            <div class="view"><img src="assets/joint-exploded.webp" width="1000" height="1200" alt="Exploded view of the robot joint. From the bottom: motor, housing, off-centre shaft, rollers, yellow cycloidal disc, output rollers, output carrier, cover and output plate. The carrier, cover and output plate are see-through because they are still to be modelled and printed."></div>
+            <div class="view"><img src="assets/joint-exploded.webp" width="1000" height="1200" alt="Exploded view of the robot joint. From the bottom: motor, housing, off-centre shaft, rollers, yellow cycloidal disc, output rollers, output carrier, cover and output plate. The carrier, cover and output plate are see-through because they aren’t printed yet."></div>
             <div class="panel" hidden>
               <button type="button" class="button">Pause</button>
               <label>Pull apart<input type="range" min="0" max="100" value="100"></label>
             </div>
-            <ul class="key"><li>Printed or purchased</li><li class="todo">Still to model and print</li></ul>
+            <ul class="key"><li>Printed or purchased</li><li class="todo">Still to print</li></ul>
             <p class="note">3D model of the full joint.<span hidden> Drag to turn it.</span></p>
           </div>
         </div>
@@ -85,12 +85,19 @@
       <div class="split">
         <h2 id="mine">What I did</h2>
         <ul class="points">
-          <li>Modelled the disc, housing, off-centre shaft and both rollers in SolidWorks.</li>
+          <li>Modelled the disc, housing, off-centre shaft, both rollers and the housing cover in SolidWorks.</li>
           <li>Measured the motor shaft, and printed test rings to find the hole size each bearing needs.</li>
-          <li>Printed all five parts, and changed the dimensions when a first version didn’t fit.</li>
+          <li>Printed every one except the cover, and changed the dimensions when a first version didn’t fit.</li>
           <li>Tested the disc by rolling it around the ring, and checked the motor, screws and rollers in the housing.</li>
         </ul>
       </div>
+      <figure class="screen">
+        <video controls muted playsinline preload="none" width="1280" height="688" poster="assets/cover-poster.webp" aria-label="Timelapse of the housing cover being modelled in SolidWorks, 32 seconds, no sound">
+          <source src="assets/cover-timelapse.mp4" type="video/mp4">
+          <a href="assets/cover-timelapse.mp4">Open the timelapse</a>
+        </video>
+        <figcaption>Modelling the housing cover in SolidWorks: 20 minutes of work in 32 seconds, no sound. The 47.4 mm bearing seat is the size I found with my test rings.</figcaption>
+      </figure>
     </section>
 
     <section class="band field" aria-labelledby="how">
@@ -136,7 +143,7 @@
     <section class="band field" id="status" aria-labelledby="status-title">
       <div class="intro">
         <h2 id="status-title">Where each part stands</h2>
-        <p class="note">Updated December 29, 2026</p>
+        <p class="note">Updated December 30, 2026</p>
       </div>
       <div class="table">
         <table class="stack">
@@ -146,7 +153,8 @@
             <tr><th scope="row">Off-centre shaft</th><td><span class="state done">Fits</span></td><td>One of three trial sizes fits the motor shaft, bearing and set screw. Later reprints came out too tight, so I’m keeping that one</td></tr>
             <tr><th scope="row">Rollers</th><td><span class="state done">Fits</span></td><td>All printed. The ring rollers spin freely on M4 screws</td></tr>
             <tr><th scope="row">Housing</th><td><span class="state done">Fits</span></td><td>Printed. The motor, screws and rollers all fit</td></tr>
-            <tr><th scope="row">Output carrier, cover and plate</th><td><span class="state">Next</span></td><td>To be modelled and printed</td></tr>
+            <tr><th scope="row">Housing cover</th><td><span class="state">Modelled</span></td><td>Finished in SolidWorks. Next, I’ll print it and check the large bearing in it</td></tr>
+            <tr><th scope="row">Output carrier and plate</th><td><span class="state">Next</span></td><td>To be modelled and printed</td></tr>
             <tr><th scope="row">Motor, driver and code</th><td><span class="state">Next</span></td><td>NEMA 17 stepper, TMC2209 driver and Arduino, to be run without the gearbox first</td></tr>
           </tbody>
         </table>
