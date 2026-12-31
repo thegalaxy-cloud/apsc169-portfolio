@@ -11,7 +11,7 @@
     ['Frame', ['frame', 'still', 'grey', 0, 0]],
     ['Servo arm', ['horn', 'turn', 'red', 0, -44]],
     ['Gear', ['pinion', 'turn', 'red', 0, -68]],
-    ['Steel rods', ['rods', 'still', 'steel', 0, -88]],
+    ['Guide rods', ['rods', 'still', 'steel', 0, -88]],
     ['Jaws', ['jaw_r', 'right', 'blue', 30, -118], ['jaw_l', 'left', 'blue', -30, -118]],
     ['Sensor screws', ['s_cell_top', 'right', 'steel', 62, -158]],
     ['Force sensor', ['cell', 'right', 'yellow', 30, -158]],
