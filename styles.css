@@ -106,8 +106,8 @@ nav a[aria-current] { color: var(--ink); box-shadow: inset 0 -3px var(--slow); }
 .cards img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: var(--field); border-radius: 4px; }
 .cards img.whole { object-fit: contain; padding: 14px; }
 .cards .kind { margin: 16px 0 6px; font-size: 16px; }
-.cards h3 a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 4px; }
-.cards h3 a:hover { color: var(--blue); }
+.cards h3 a, .also h3 a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.cards h3 a:hover, .also h3 a:hover { color: var(--blue); }
 .cards h3 + p { margin: 10px 0 16px; }
 .cards .tags { margin-top: auto; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
@@ -252,6 +252,10 @@ html:has(.image-dialog[open]) { overflow: hidden; }
 .joint3d .panel .button { min-width: 92px; justify-content: center; }
 .joint3d label { font-weight: 500; font-size: 16px; }
 .joint3d input { display: block; width: 100%; height: 28px; margin: 0; accent-color: var(--ink); }
+.joint3d .key { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 12px 0 0; padding: 0; list-style: none; font-size: 16px; font-weight: 500; }
+.joint3d .key li { display: flex; align-items: center; gap: 8px; margin: 0; }
+.joint3d .key li::before { content: ""; width: 15px; height: 15px; border: 1.5px solid var(--ink); background: var(--ink); }
+.joint3d .key .todo::before { border: 1.5px dashed var(--soft); background: none; }
 .joint3d .note { margin-top: 10px; }
 
 /* Screen recording */

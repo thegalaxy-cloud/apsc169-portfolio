@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Force-sensing gripper | David Li</title>
+  <meta name="description" content="A planned robot gripper that measures how hard it squeezes and stops at a set force. See which parts are bought and which are still to come.">
+  <meta property="og:title" content="Force-sensing gripper | David Li">
+  <meta property="og:description" content="A planned robot gripper that measures how hard it squeezes and stops at a set force. See which parts are bought and which are still to come.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="menu.js" defer></script>
+  <script src="gripper3d/view.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div>
+      <a class="wordmark" href="index.html">David Li</a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <details><summary class="here">Personal projects</summary><div><a href="robot-joint.html">Robot joint<span>15:1 gearbox, in progress</span></a><a href="gripper.html" aria-current="page">Force-sensing gripper<span>Collecting parts</span></a></div></details>
+        <details><summary>Team projects</summary><div><a href="end-cap.html">Underwater vehicle end cap<span>Okanagan Marine Robotics</span></a><a href="project.html">Passive cooling<span>APSC 169 design project</span></a></div></details>
+        <a href="resume.html">Résumé</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <div class="words">
+          <p class="kind">Personal project, just started</p>
+          <h1 id="title">A gripper that feels how hard it squeezes</h1>
+          <p class="lead">Soft fruit bruises easily. This gripper will measure its own squeeze and stop at a set force.</p>
+          <p>It will go on the end of the arm that my <a href="robot-joint.html">robot joint</a> moves. I’m still collecting the parts, and nothing has been printed yet.</p>
+          <div class="row"><a class="button" href="#status">See what I have</a></div>
+        </div>
+        <div class="stage">
+          <div class="joint3d">
+            <div class="view"><img src="assets/gripper-exploded.webp" width="1000" height="1200" alt="Exploded view of the planned gripper. From the top: servo, frame, servo arm, gear, steel rods, jaws, force sensor, spacer and two soft fingers. The servo, servo arm, force sensor and some screws and nuts are solid, and the other parts are see-through."></div>
+            <ul class="key"><li>Bought</li><li class="todo">Still to come</li></ul>
+            <div class="panel" hidden>
+              <button type="button" class="button">Pause</button>
+              <label>Pull apart<input type="range" min="0" max="100" value="100"></label>
+            </div>
+            <p class="note">3D model of the planned gripper.<span hidden> Drag to turn it.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band facts" aria-label="Project summary">
+      <dl>
+        <div><dt>Status</dt><dd>Collecting parts</dd></div>
+        <div><dt>Started</dt><dd>December 2026</dd></div>
+        <div><dt>Planned tools</dt><dd>SolidWorks, 3D printer, Arduino Uno R3</dd></div>
+        <div><dt>Main parts</dt><dd>MG90S servo, 1 kg load cell, HX711 amplifier</dd></div>
+      </dl>
+    </section>
+
+    <section class="band field" aria-labelledby="how">
+      <div class="split">
+        <h2 id="how">How it will work</h2>
+        <ol class="points">
+          <li>A servo turns a gear, which slides the two jaws together.</li>
+          <li>The soft fingers touch the fruit and bend around it.</li>
+          <li>A force sensor behind one finger measures the squeeze.</li>
+          <li>The Arduino stops the servo when the force reaches the set value.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" id="status" aria-labelledby="status-title">
+      <div class="intro">
+        <h2 id="status-title">What I have, and what’s still to come</h2>
+        <p class="note">Updated December 31, 2026</p>
+      </div>
+      <div class="table">
+        <table class="stack">
+          <thead><tr><th scope="col">Part</th><th scope="col">State</th><th scope="col">What it’s for</th></tr></thead>
+          <tbody>
+              <tr><th scope="row">Servo</th><td><span class="state done">Bought</span></td><td>MG90S. It will turn the gear that opens and closes the fingers</td></tr>
+              <tr><th scope="row">Force sensor</th><td><span class="state done">Bought</span></td><td>1 kg load cell. It will measure the squeeze on one finger</td></tr>
+              <tr><th scope="row">Amplifier board</th><td><span class="state done">Bought</span></td><td>HX711. It turns the sensor’s small signal into a number the Arduino can read</td></tr>
+              <tr><th scope="row">Arduino and 5 V adapter</th><td><span class="state done">Bought</span></td><td>The Arduino is shared with the robot joint. The adapter powers the servo</td></tr>
+              <tr><th scope="row">TPU filament</th><td><span class="state done">Bought</span></td><td>Flexible plastic for the two soft fingers</td></tr>
+              <tr><th scope="row">Screws and nuts</th><td><span class="state now">Partly here</span></td><td>The sensor screws and plain nuts are here. The M4 screws and lock nuts are ordered</td></tr>
+              <tr><th scope="row">Steel rods</th><td><span class="state">To buy</span></td><td>Two short rods that keep the jaws sliding straight</td></tr>
+              <tr><th scope="row">Frame, jaws, gear and spacer</th><td><span class="state">To print</span></td><td>They hold the servo and turn its motion into sliding</td></tr>
+              <tr><th scope="row">Soft fingers</th><td><span class="state">To print</span></td><td>They touch the fruit and bend around it</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <div>
+        <h2>Get in touch</h2>
+        <p>David Li, engineering student, UBC Okanagan<br><a href="mailto:xli290@student.ubc.ca">xli290@student.ubc.ca</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="robot-joint.html">Robot joint</a>
+        <a href="gripper.html" aria-current="page">Force-sensing gripper</a>
+        <a href="end-cap.html">Underwater vehicle end cap</a>
+        <a href="project.html">Passive cooling</a>
+        <a href="resume.html">Résumé</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
