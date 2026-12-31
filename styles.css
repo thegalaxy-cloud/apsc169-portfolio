@@ -259,5 +259,5 @@ html:has(.image-dialog[open]) { overflow: hidden; }
 .joint3d .note { margin-top: 10px; }
 
 /* Screen recording */
-.screen { margin-top: clamp(28px, 4vw, 48px); }
+.screens { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 32px 28px; margin-top: clamp(28px, 4vw, 48px); }
 .screen video { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--field); }

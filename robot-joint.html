@@ -35,7 +35,7 @@
           <p class="kind">Personal project, in progress since December 2026</p>
           <h1 id="title">A 3D-printed gearbox for a robot joint</h1>
           <p class="lead">A small motor spins fast but weakly. A robot arm needs the opposite, so I’m building a 15:1 cycloidal gearbox that trades speed for torque.</p>
-          <p>Throughout December, I modelled the disc, rollers and housing in SolidWorks, 3D printed them, and tested the cycloidal motion by hand. The output side and the motor come next.</p>
+          <p>Throughout December, I modelled the disc, rollers and housing in SolidWorks, 3D printed them, and tested the cycloidal motion by hand. I’ve also modelled the housing cover and output carrier, and printing them comes next.</p>
           <div class="row"><a class="button" href="#status">See where it stands</a></div>
         </div>
         <div class="stage">
@@ -85,12 +85,13 @@
       <div class="split">
         <h2 id="mine">What I did</h2>
         <ul class="points">
-          <li>Modelled the disc, housing, off-centre shaft, both rollers and the housing cover in SolidWorks.</li>
+          <li>Modelled the disc, housing, off-centre shaft, both rollers, housing cover and output carrier in SolidWorks.</li>
           <li>Measured the motor shaft, and printed test rings to find the hole size each bearing needs.</li>
-          <li>Printed every one except the cover, and changed the dimensions when a first version didn’t fit.</li>
+          <li>Printed all but the cover and carrier, and changed the dimensions when a first version didn’t fit.</li>
           <li>Tested the disc by rolling it around the ring, and checked the motor, screws and rollers in the housing.</li>
         </ul>
       </div>
+      <div class="screens">
       <figure class="screen">
         <video controls muted playsinline preload="none" width="1280" height="688" poster="assets/cover-poster.webp" aria-label="Timelapse of the housing cover being modelled in SolidWorks, 32 seconds, no sound">
           <source src="assets/cover-timelapse.mp4" type="video/mp4">
@@ -98,6 +99,14 @@
         </video>
         <figcaption>Modelling the housing cover in SolidWorks: 20 minutes of work in 32 seconds, no sound. The 47.4 mm bearing seat is the size I found with my test rings.</figcaption>
       </figure>
+      <figure class="screen">
+        <video controls muted playsinline preload="none" width="1280" height="688" poster="assets/carrier-poster.webp" aria-label="Timelapse of the output carrier being modelled in SolidWorks, 31 seconds, no sound">
+          <source src="assets/carrier-timelapse.mp4" type="video/mp4">
+          <a href="assets/carrier-timelapse.mp4">Open the timelapse</a>
+        </video>
+        <figcaption>Modelling the output carrier: 14 minutes of work in 31 seconds, no sound. Its 34.8 mm hub is the size that fit inside the large bearing.</figcaption>
+      </figure>
+      </div>
     </section>
 
     <section class="band field" aria-labelledby="how">
@@ -154,7 +163,8 @@
             <tr><th scope="row">Rollers</th><td><span class="state done">Fits</span></td><td>All printed. The ring rollers spin freely on M4 screws</td></tr>
             <tr><th scope="row">Housing</th><td><span class="state done">Fits</span></td><td>Printed. The motor, screws and rollers all fit</td></tr>
             <tr><th scope="row">Housing cover</th><td><span class="state">Modelled</span></td><td>Finished in SolidWorks. Next, I’ll print it and check the large bearing in it</td></tr>
-            <tr><th scope="row">Output carrier and plate</th><td><span class="state">Next</span></td><td>To be modelled and printed</td></tr>
+            <tr><th scope="row">Output carrier</th><td><span class="state">Modelled</span></td><td>Finished in SolidWorks. Next, I’ll print it and check its hub in the large bearing</td></tr>
+            <tr><th scope="row">Output plate</th><td><span class="state">Next</span></td><td>To be modelled and printed</td></tr>
             <tr><th scope="row">Motor, driver and code</th><td><span class="state">Next</span></td><td>NEMA 17 stepper, TMC2209 driver and Arduino, to be run without the gearbox first</td></tr>
           </tbody>
         </table>
