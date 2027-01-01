@@ -261,3 +261,8 @@ html:has(.image-dialog[open]) { overflow: hidden; }
 /* Screen recording */
 .screens { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 32px 28px; margin-top: clamp(28px, 4vw, 48px); }
 .screen video { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--field); }
+
+/* Assembly photos: widths follow the photos' shapes, so all three are equally tall */
+.assembly { display: grid; grid-template-columns: 716fr 430fr 430fr; gap: clamp(14px, 1.8vw, 24px); margin: 32px 0 44px; }
+.assembly img { display: block; width: 100%; height: auto; }
+@media (max-width: 700px) { .assembly { grid-template-columns: 1fr 1fr; } .assembly figure:first-child { grid-column: 1 / -1; } }

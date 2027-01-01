@@ -44,7 +44,7 @@
           <p class="kind">Personal project, in progress since December 2026</p>
           <h1 id="title">A 3D-printed gearbox for a robot joint</h1>
           <p class="lead">A small motor spins fast but weakly. A robot arm needs the opposite, so I’m building a 15:1 cycloidal gearbox that trades speed for torque.</p>
-          <p>Throughout December, I modelled eight parts in SolidWorks, 3D printed them, and tested the cycloidal motion by hand. Next, I’ll check how the newest prints fit and assemble the joint.</p>
+          <p>Throughout December, I modelled eight parts in SolidWorks and 3D printed them. The gearbox is now fully assembled, and I can turn its input shaft by hand. Next, I’ll wire up the motor driver with an Arduino.</p>
           <div class="row"><a class="button" href="#status">See where it stands</a></div>
         </div>
         <div class="stage">
@@ -62,7 +62,7 @@
 
     <section class="band facts" aria-label="Project summary">
       <dl>
-        <div><dt>My role</dt><dd>CAD modelling, 3D printing and fit testing</dd></div>
+        <div><dt>My role</dt><dd>CAD modelling, 3D printing, fit testing and assembly</dd></div>
         <div><dt>Dates</dt><dd>December 2026 to now</dd></div>
         <div><dt>Tools</dt><dd>SolidWorks, 3D printer, Arduino Uno R3</dd></div>
         <div><dt>Skills</dt><dd>CAD modelling, 3D printing. In progress: C++, breadboard wiring</dd></div>
@@ -79,8 +79,8 @@
           <table class="stack">
             <thead><tr><th scope="col">Goal</th><th scope="col">State</th><th scope="col">Result</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Printed parts fit purchased bearings</th><td><span class="state done">Met so far</span></td><td>The motor, small bearing, screws and rollers fit</td></tr>
-              <tr><th scope="row">Disc rolls without jamming</th><td><span class="state done">Met by hand</span></td><td>The disc rolls around the rollers without jamming</td></tr>
+              <tr><th scope="row">Printed parts fit purchased bearings</th><td><span class="state done">Met</span></td><td>Everything fits together in the assembled gearbox, though some rollers are tight</td></tr>
+              <tr><th scope="row">Disc rolls without jamming</th><td><span class="state done">Met by hand</span></td><td>I can turn the assembled gearbox by its input shaft</td></tr>
               <tr><th scope="row">2 N·m of output torque</th><td><span class="state">Not tested</span></td><td>None yet</td></tr>
               <tr><th scope="row">Low backlash</th><td><span class="state">Not tested</span></td><td>None yet</td></tr>
             </tbody>
@@ -105,6 +105,7 @@
           <li>Measured the motor shaft, and printed test rings to find the hole size each bearing needs.</li>
           <li>Printed all eight, and changed the dimensions when a first version didn’t fit.</li>
           <li>Tested the disc by rolling it around the ring, and checked the motor, screws and rollers in the housing.</li>
+          <li>Assembled the gearbox with the motor attached, and turned its input shaft by hand.</li>
         </ul>
       </div>
       <div class="screens">
@@ -165,10 +166,38 @@
       </div>
     </section>
 
-    <section class="band field" id="status" aria-labelledby="status-title">
+    <section class="band field" aria-labelledby="assembly">
+      <h2 id="assembly">The first assembly</h2>
+      <div class="assembly">
+        <figure>
+          <img src="assets/assembly-open.webp" width="716" height="573" loading="lazy" alt="The gearbox opened into two halves: the white housing with a ring of red rollers around the white disc, and the white cover holding the red output carrier with four rollers">
+          <figcaption>Opened up: the disc inside its ring of 16 rollers, and the cover with the output carrier.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/assembly-front.webp" width="430" height="573" loading="lazy" alt="Front of the assembled gearbox: a white cover around a red output plate">
+          <figcaption>The output plate, where the arm will attach.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/assembly-side.webp" width="430" height="573" loading="lazy" alt="Side of the assembled gearbox, with the black stepper motor mounted behind the white housing">
+          <figcaption>Assembled, with the motor behind the housing.</figcaption>
+        </figure>
+      </div>
+      <div class="split even">
+        <div>
+          <h3>Simple screws first</h3>
+          <p>For this early prototype, I chose simplicity over strength. Instead of adding metal threaded inserts, I drove M3 × 16 mm screws straight into 2.7 mm printed holes, so they cut their own threads in the PLA.</p>
+        </div>
+        <div>
+          <h3>Some rollers are too tight</h3>
+          <p>The rollers fit on their shafts, but some resist turning instead of spinning freely. That adds friction, which could lower the gearbox’s efficiency. In the next version, I’ll give the rollers more clearance and try larger pilot holes for the screws.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="status" aria-labelledby="status-title">
       <div class="intro">
         <h2 id="status-title">Where each part stands</h2>
-        <p class="note">Updated December 31, 2026</p>
+        <p class="note">Updated January 1, 2027</p>
       </div>
       <figure style="margin-bottom:28px">
         <img src="assets/joint-parts.webp" width="1600" height="1042" loading="lazy" alt="The real parts laid out on a wooden table and labelled: housing, cover, output carrier, output plate, cycloidal disc, rollers, off-centre shaft, two bearings, stepper motor, screws and nuts">
@@ -178,20 +207,20 @@
         <table class="stack">
           <thead><tr><th scope="col">Part</th><th scope="col">State</th><th scope="col">What I know so far</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Cycloidal disc</th><td><span class="state done">Works</span></td><td>Rolls around the ring by hand, and the small bearing pushes in by hand</td></tr>
+            <tr><th scope="row">Cycloidal disc</th><td><span class="state done">Works</span></td><td>Rolls inside the assembled gearbox when I turn the input shaft by hand</td></tr>
             <tr><th scope="row">Off-centre shaft</th><td><span class="state done">Fits</span></td><td>One of three trial sizes fits the motor shaft, bearing and set screw. Later reprints came out too tight, so I’m keeping that one</td></tr>
-            <tr><th scope="row">Rollers</th><td><span class="state done">Fits</span></td><td>All printed. The ring rollers spin freely on M4 screws</td></tr>
+            <tr><th scope="row">Rollers</th><td><span class="state now">Needs work</span></td><td>All fit, but some resist turning. I’ll add clearance in the next version</td></tr>
             <tr><th scope="row">Housing</th><td><span class="state done">Fits</span></td><td>Printed. The motor, screws and rollers all fit</td></tr>
-            <tr><th scope="row">Housing cover</th><td><span class="state">Printed</span></td><td>Next, I’ll check the large bearing in it</td></tr>
-            <tr><th scope="row">Output carrier</th><td><span class="state">Printed</span></td><td>Next, I’ll check its hub in the large bearing</td></tr>
-            <tr><th scope="row">Output plate</th><td><span class="state">Printed</span></td><td>Next, I’ll check its fit with the output carrier</td></tr>
-            <tr><th scope="row">Motor, driver and code</th><td><span class="state">Next</span></td><td>NEMA 17 stepper, TMC2209 driver and Arduino, to be run without the gearbox first</td></tr>
+            <tr><th scope="row">Housing cover</th><td><span class="state done">Fits</span></td><td>Assembled, with the large bearing inside it</td></tr>
+            <tr><th scope="row">Output carrier</th><td><span class="state done">Fits</span></td><td>Assembled, with its hub in the large bearing</td></tr>
+            <tr><th scope="row">Output plate</th><td><span class="state done">Fits</span></td><td>Assembled on the front, where the arm will attach</td></tr>
+            <tr><th scope="row">Motor, driver and code</th><td><span class="state">Next</span></td><td>The NEMA 17 stepper is mounted. Next, I’ll wire the TMC2209 driver and Arduino on a breadboard</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <section class="band" aria-labelledby="tests">
+    <section class="band field" aria-labelledby="tests">
       <div class="split">
         <div>
           <h2 id="tests">What I’ll test next</h2>
@@ -204,14 +233,15 @@
               <tr><th scope="row">Output torque</th><td>A 100 mm arm presses on a kitchen scale while the motor current is limited</td><td>2 N·m</td></tr>
               <tr><th scope="row">Backlash</th><td>The motor shaft is held while a 300 mm pointer shows how far the output can rock</td><td>A first number, then a smaller one</td></tr>
               <tr><th scope="row">Tighter disc</th><td>Print a second disc with less clearance and repeat both tests</td><td>Less play without binding</td></tr>
+              <tr><th scope="row">Looser rollers</th><td>Print rollers with more clearance, and turn each one on its shaft</td><td>Every roller spins freely</td></tr>
             </tbody>
           </table>
-          <p class="note" style="margin-top:16px">These are goals. I haven’t measured torque or backlash yet. Each test will be repeated five times.</p>
+          <p class="note" style="margin-top:16px">These are goals. I haven’t measured torque or backlash yet. The torque and backlash tests will be repeated five times.</p>
         </div>
       </div>
     </section>
 
-    <section class="band field" aria-labelledby="future">
+    <section class="band" aria-labelledby="future">
       <div class="split">
         <h2 id="future">Where it’s going</h2>
         <div>
